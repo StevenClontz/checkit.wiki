@@ -1,4 +1,47 @@
 SpaTeXt is an XML vocabulary based upon [PreTeXt](https://pretextbook.org) project. SpaTeXt is isomorphic to a subset of PreTeXt, but written for use in apps ("SPA" is an initialism for "Single Page Apps" such as the CheckIt Viewer) rather than being compiled locally before distribution.
 
-In CheckIt, templates are written using [Mustache](https://mustache.github.io/) to inject randomized data created by a [generator](generator).
+In CheckIt, templates are written using [Mustache](https://mustache.github.io/) to inject randomized data created by a [generator](generators).
+
+The following tags are currently supported.
+
+## Structural Tags
+
+These tags can only contain other structural or content tags. Any bare text nodes are ignored.
+
+- `<exercise>`
+
+  Represents an exercise. Contains a `<statement>` and either an `<answer>` or several sub`<exercise>`s.
+
+- `<statement>`
+
+  Describes the task to be completed, or introduces several sub`<exercises>`s. Contains content tags.
+
+## Content Tags
+
+These tags (similar to HTML) are used to describe content to be displayed to the solver.
+Unless stated otherwise, they contain bare text nodes and mathematical tags
+(they cannot be nested).
+
+- `<title>`
+
+  Describes the title or header content for its parent tag. Should be the only title for its parent
+  and is displayed before any other content.
+
+- `<p>`
+
+  Describes a paragraph of content.
+
+- `<ul>`
+
+  Represents an unordered list. Contains only `<li>` list items.
+
+## List tags
+
+Tags only used within lists.
+
+- `<li>`
+
+  Represents an item of a list. Contains bare text nodes and mathematical tags.
+
+  
 
