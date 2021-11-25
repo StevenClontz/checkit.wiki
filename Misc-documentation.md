@@ -1,6 +1,8 @@
 These notes should be edited and factored out into their own wiki pages.
 
+## checkit platform repo
 
+TODO: also move over notes from https://github.com/StevenClontz/checkit-platform
 
 ## Connect with the community
 
