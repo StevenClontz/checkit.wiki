@@ -61,7 +61,7 @@ These tags contain only bare text nodes.
 
 - `<em>`
 
-  Describes emphasized (usually with **bold** or *italics*) text.
+  Describes **emphasized** text.
   
 - `<url>`
 
