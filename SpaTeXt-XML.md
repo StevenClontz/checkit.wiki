@@ -63,7 +63,7 @@ These tags contain only bare text nodes.
 
 - `<q>`
 
-  "Quoted" text.
+  "Quoted" text. (Use this for optimal display in both HTML-based outputs and LaTeX.)
 
 - `<c>`
 
