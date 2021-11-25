@@ -10,7 +10,12 @@ These tags can only contain other structural or content tags. Any bare text node
 
 - `<exercise>`
 
-  Represents an exercise. Contains a `<statement>` and either an `<answer>` or several sub`<exercise>`s.
+  Represents an exercise. Contains a `<statement>` and either an `<answer>` or several `<task>`s.
+
+- `<exercise>`
+
+  Represents a task within an exercise. Contains a `<statement>` and either an `<answer>` or 
+  several sub`<task>`s.
 
 - `<statement>`
 
