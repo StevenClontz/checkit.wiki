@@ -10,17 +10,21 @@ These tags can only contain other structural or content tags. Any bare text node
 
 - `<exercise>`
 
-  Represents an exercise. Contains a `<statement>` and either an `<answer>` or several `<task>`s.
+  An exercise. Contains a `<statement>` and either an `<answer>` or several `<task>`s.
 
 - `<task>`
 
-  Represents a task within an exercise. Contains a `<statement>` and either an `<answer>` or 
+  A task within an exercise. Contains a `<statement>` and either an `<answer>` or 
   several sub`<task>`s.
 
 - `<statement>`
 
-  Describes the question to be answered or work to be completed, or introduces several sub`<task>`s.
+  The question to be answered or work to be completed, or introduces several sub`<task>`s.
   Contains content tags.
+
+- `<answer>`
+
+  The "final" answer to the exercise/task. Contains content tags.
 
 ## Content Tags
 
@@ -28,16 +32,16 @@ These tags (similar to HTML) are used to describe content to be displayed to the
 
 - `<title>`
 
-  Describes the title or header content for its parent tag. Should be the only title for its parent
+  The title or header content for its parent tag. Should be the only title for its parent
   and is displayed before any other content. Contains only bare text nodes and `<m>`.
 
 - `<p>`
 
-  Describes a paragraph of content. Contains bare text nodes and mathematical/formatting tags.
+  A paragraph of content. Contains bare text nodes and mathematical/formatting tags.
 
 - `<ul>`
 
-  Represents an unordered list. Contains only `<li>` list items.
+  An unordered list. Contains only `<li>` list items.
 
 ## List Tags
 
@@ -45,7 +49,7 @@ Tags only used within lists.
 
 - `<li>`
 
-  Represents an item of a list. Contains content tags (bare text nodes are ignored).
+  An item of a list. Contains content tags (bare text nodes are ignored).
 
 ## Mathematical/Formatting Tags
 
@@ -53,24 +57,24 @@ These tags contain only bare text nodes.
 
 - `<m>`
 
-  Describes mathematical notation using LaTeX. Supports one attribute:
+  Mathematical notation expressed as LaTeX. Supports one attribute:
 
   - `style="inline"` (default) or `"display"`
 
 - `<q>`
 
-  Describes "quoted" text.
+  "Quoted" text.
 
 - `<c>`
 
-  Describes `code` style text.
+  `Code` style text.
 
 - `<em>`
 
-  Describes **emphasized** text.
+  **Emphasized** text.
   
 - `<url>`
 
-  Describes a hyperlink. Text node is the displayed text, with one required attribute:
+  A [hyperlink](#). Text node is the displayed text, with one required attribute:
 
   - `href="https://example.org"`
