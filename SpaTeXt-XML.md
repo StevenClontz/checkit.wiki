@@ -18,8 +18,7 @@ These tags can only contain other structural or content tags. Any bare text node
 
 ## Content Tags
 
-These tags (similar to HTML) are used to describe content to be displayed to the solver.
-Unless stated otherwise, they contain bare text nodes and mathematical/formatting tags.
+These tags (similar to HTML) are used to describe content to be displayed to the reader.
 
 - `<title>`
 
