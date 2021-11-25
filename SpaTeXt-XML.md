@@ -55,6 +55,10 @@ These tags contain only bare text nodes.
 
   Describes "quoted" text.
 
+- `<c>`
+
+  Describes `code` style text.
+
 - `<em>`
 
   Describes emphasized (usually with **bold** or *italics*) text.
