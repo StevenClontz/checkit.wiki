@@ -19,7 +19,8 @@ These tags can only contain other structural or content tags. Any bare text node
 
 - `<statement>`
 
-  Describes the task to be completed, or introduces several sub`<exercises>`s. Contains content tags.
+  Describes the question to be answered or work to be completed, or introduces several sub`<task>`s.
+  Contains content tags.
 
 ## Content Tags
 
