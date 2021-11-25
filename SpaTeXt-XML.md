@@ -19,8 +19,7 @@ These tags can only contain other structural or content tags. Any bare text node
 ## Content Tags
 
 These tags (similar to HTML) are used to describe content to be displayed to the solver.
-Unless stated otherwise, they contain bare text nodes and mathematical tags
-(they cannot be nested).
+Unless stated otherwise, they contain bare text nodes and mathematical/formatting tags.
 
 - `<title>`
 
@@ -35,13 +34,34 @@ Unless stated otherwise, they contain bare text nodes and mathematical tags
 
   Represents an unordered list. Contains only `<li>` list items.
 
-## List tags
+## List Tags
 
 Tags only used within lists.
 
 - `<li>`
 
-  Represents an item of a list. Contains bare text nodes and mathematical tags.
+  Represents an item of a list. Contains content tags (bare text nodes are ignored).
 
+## Mathematical/Formatting Tags
+
+These tags contain only bare text nodes.
+
+- `<m>`
+
+  Describes mathematical notation using LaTeX. Supports one attribute:
+
+  - `style="inline"` (default) or `"display"`
+
+- `<q>`
+
+  Describes "quoted" text.
+
+- `<em>`
+
+  Describes emphasized (usually with **bold** or *italics*) text.
   
+- `<url>`
 
+  Describes a hyperlink. Text node is the displayed text, with one required attribute:
+
+  - `href="https://example.org"`
