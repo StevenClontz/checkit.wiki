@@ -24,11 +24,11 @@ Unless stated otherwise, they contain bare text nodes and mathematical/formattin
 - `<title>`
 
   Describes the title or header content for its parent tag. Should be the only title for its parent
-  and is displayed before any other content.
+  and is displayed before any other content. Contains only bare text nodes and `<m>`.
 
 - `<p>`
 
-  Describes a paragraph of content.
+  Describes a paragraph of content. Contains bare text nodes and mathematical/formatting tags.
 
 - `<ul>`
 
