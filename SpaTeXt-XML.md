@@ -61,6 +61,8 @@ These tags contain only bare text nodes.
 
   - `style="inline"` (default) or `"display"`
 
+  - Can use `<me>` in place of `<m style="display">`
+
 - `<q>`
 
   "Quoted" text. (Use this for optimal display in both HTML-based outputs and LaTeX.)
