@@ -53,11 +53,11 @@ Tags only used within lists.
 
 ## Mathematical/Formatting Tags
 
-These tags contain only bare text nodes.
+These tags generally contain bare text nodes and mathematical/formatting tags.
 
 - `<m>`
 
-  Mathematical notation expressed as LaTeX. Supports one attribute:
+  Mathematical notation expressed as LaTeX. Only contains bare text nodes. Supports one attribute:
 
   - `style="inline"` (default) or `"display"`
 
@@ -69,7 +69,7 @@ These tags contain only bare text nodes.
 
 - `<c>`
 
-  `Code` style text.
+  `Code` style text. Only contains bare text nodes.
 
 - `<em>`
 
@@ -77,6 +77,7 @@ These tags contain only bare text nodes.
   
 - `<url>`
 
-  A [hyperlink](#). Text node is the displayed text, with one required attribute:
+  A [hyperlink](#). Only contains bare text nodes, the displayed text.
+  One required attribute (which is displayed if the element has no content):
 
   - `href="https://example.org"`
