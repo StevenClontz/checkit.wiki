@@ -6,8 +6,8 @@ TODO: also move over notes from https://github.com/StevenClontz/checkit-platform
 
 ## Connect with the community
 
-Our community of authors and developers is organized in the #checkit-app channel of the
-[Mastery Grading Slack workspace](https://bit.ly/join-mastery-grading). Come join us!
+Our community of authors and developers is organized in the `#checkit-app` channel of the
+[Alternative Grading Slack workspace](https://bit.ly/join-mastery-grading). Come join us!
 
 ## Using your bank with the CheckIt Viewer
 
