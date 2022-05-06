@@ -8,46 +8,42 @@ The following tags are currently supported.
 
 These tags can only contain other structural or content tags. Any bare text nodes are ignored.
 
-- `<exercise>`
+- `<knowl type="exercise">`
 
-  An exercise. Contains a `<statement>` and either an `<answer>` or several `<task>`s.
+  An exercise. May have a `<title>`.
+  May have an `<intro>` and `<outtro type="answer">`.
+  Either contains `<content>` or has several `<part>`s.
 
-- `<task>`
+- `<part>`
 
-  A task within an exercise. Contains a `<statement>` and either an `<answer>` or 
-  several sub`<task>`s.
-
-- `<statement>`
-
-  The question to be answered or work to be completed, or introduces several sub`<task>`s.
-  Contains content tags.
-
-- `<answer>`
-
-  The "final" answer to the exercise/task. Contains content tags.
-
-## Content Tags
-
-These tags (similar to HTML) are used to describe content to be displayed to the reader.
+  A task within an exercise. Accepts same tags as `<knowl>`.
 
 - `<title>`
 
-  The title or header content for its parent tag. Should be the only title for its parent
-  and is displayed before any other content. Contains only bare text nodes and `<m>`.
+  The title or header content for its parent tag.
+  Contains only bare text nodes and `<m>`.
+
+- `<intro>`, `<content>`, `<outtro>`
+
+  Contains content tags.
+
+## Content Tags
+
+These tags are used to describe content to be displayed to the reader.
 
 - `<p>`
 
   A paragraph of content. Contains bare text nodes and mathematical/formatting tags.
 
-- `<ul>`
+- `<list>`
 
-  An unordered list. Contains only `<li>` list items.
+  An unordered list. Contains only `<item>` list items.
 
 ## List Tags
 
 Tags only used within lists.
 
-- `<li>`
+- `<item>`
 
   An item of a list. Contains content tags (bare text nodes are ignored).
 
