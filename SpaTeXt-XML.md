@@ -8,10 +8,10 @@ The following tags are currently supported.
 
 These tags can only contain other structural or content tags. Any bare text nodes are ignored.
 
-- `<knowl type="exercise">`
+- `<knowl mode="exercise">`
 
   An exercise. May have a `<title>`.
-  May have an `<intro>` and `<outtro type="answer">`.
+  May have an `<intro>` and `<outtro mode="answer">`.
   Either contains `<content>` or has several `<part>`s.
 
 - `<part>`
@@ -55,9 +55,9 @@ These tags generally contain bare text nodes and mathematical/formatting tags.
 
   Mathematical notation expressed as LaTeX. Only contains bare text nodes. Supports one attribute:
 
-  - `style="inline"` (default) or `"display"`
+  - `mode="inline"` (default) or `"display"`
 
-  - Can use `<me>` in place of `<m style="display">`
+  - Can use `<me>` in place of `<m mode="display">`
 
 - `<q>`
 
