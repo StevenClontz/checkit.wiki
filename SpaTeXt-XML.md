@@ -43,7 +43,7 @@ Tags only used within lists.
 
   An item of a list. Contains content tags (bare text nodes are ignored).
 
-## Mathematical/Formatting Tags
+## Paragraph Tags
 
 These tags generally contain bare text nodes and mathematical/formatting tags.
 
@@ -73,3 +73,11 @@ These tags generally contain bare text nodes and mathematical/formatting tags.
   One required attribute (which is displayed if the element has no content):
 
   - `href="https://example.org"`
+  
+- `<image>`
+
+  An image. Its `@source` attribute is a relative link to the location of the image.
+  Its `@remote` attribute is a URL to preceed the source when the image is hosted
+  elsewhere. For example, `<image remote="https://example.org" source="image/foo.png"/>`
+  embeds an image located at `https://example.org/image/foo.png` in HTML builds,
+  and looks for an image located at `image/foo.png` in LaTeX builds.
