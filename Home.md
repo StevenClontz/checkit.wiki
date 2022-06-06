@@ -1,3 +1,3 @@
-Welcome to the CheckIt wiki!
+Welcome to the CheckIt wiki! Click "Getting Started" on the right to get started!
 
-- TODO: move over documentation from checkit-platform
+We can definitely use better documentation! Please share your writeups/videos here to help other authors!
