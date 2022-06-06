@@ -1,4 +1,4 @@
-These notes should be edited and factored out into their own wiki pages.
+These notes written for 0.1.1 should be edited and factored out into their own wiki pages.
 
 ## checkit platform repo
 
