@@ -12,11 +12,7 @@ These tags can only contain other structural or content tags. Any bare text node
 
   An exercise. May have a `<title>`.
   May have an `<intro>` and `<outtro mode="answer">`.
-  Either contains `<content>` or has several `<part>`s.
-
-- `<part>`
-
-  A task within an exercise. Accepts same tags as `<knowl>`.
+  Either contains `<content>` or has several sub`<knowl>`s.
 
 - `<title>`
 
