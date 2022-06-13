@@ -1,10 +1,10 @@
 First make sure you have Python 3.8+ and SageMath 9.6(ish)+ installed.
 
-Then (with internet access) run the following to install CheckIt 0.2.0beta0.
+Then (with internet access) run the following to install/upgrade CheckIt.
 
 ```
 python -m pip install --upgrade pip
-python -m pip install checkit-dashboard==0.2.0b0
+python -m pip install --upgrade checkit-dashboard
 ```
 
 Then you can create your new bank as follows.
