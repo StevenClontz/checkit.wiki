@@ -11,17 +11,27 @@ These tags can only contain other structural or content tags. Any bare text node
 - `<knowl mode="exercise">`
 
   An exercise. May have a `<title>`.
-  May have an `<intro>` and `<outtro mode="answer">`.
-  Either contains `<content>` or has several sub`<knowl>`s.
+  May have an `<intro>` and `<outtro>`.
+  Either contains `<content>` or has several sub`<knowl>`s (subtasks).
 
 - `<title>`
 
   The title or header content for its parent tag.
   Contains only bare text nodes and `<m>`.
 
-- `<intro>`, `<content>`, `<outtro>`
+- `<intro>`
 
-  Contains content tags.
+  Contains content tags. Appears first, usually to introduce several
+  subtasks (given as sub`<knowl>`s).
+
+- `<content>`
+
+  Contains content tags. Describes the task that the learner should
+  complete.
+
+- `<outtro>`
+
+  Contains content tags. Describes the "final answer" to the corresponding task.
 
 ## Content Tags
 
@@ -33,17 +43,15 @@ These tags are used to describe content to be displayed to the reader.
 
 - `<list>`
 
-  An unordered list. Contains only `<item>` list items.
+  An unordered list. Contains only `<item>` list items. (Ordered lists are not curently
+  supported, but often an ordered list is really a sequence of subtasks and should be
+  created as sub`<knowl>`s instead.)
 
-## List Tags
+    - `<item>`
 
-Tags only used within lists.
+      An item of a list. Contains content tags (bare text nodes are ignored).
 
-- `<item>`
-
-  An item of a list. Contains content tags (bare text nodes are ignored).
-
-## Paragraph Tags
+## Math/formatting Tags
 
 These tags generally contain bare text nodes and mathematical/formatting tags.
 
