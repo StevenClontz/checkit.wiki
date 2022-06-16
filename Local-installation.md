@@ -1,5 +1,3 @@
-# Installing the CheckIt Platform locally
-
 CheckIt requires Python version 3.8 or higher.
 
 ## Windows
