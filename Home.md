@@ -2,6 +2,13 @@ Welcome to the CheckIt wiki! Click "Getting Started" on the right to get started
 
 We can definitely use better documentation! Please share your writeups/videos here to help other authors!
 
+## Connect with the community
+
+Our community of authors and developers is organized in the `#checkit-app` channel of the
+[Alternative Grading Slack workspace](https://bit.ly/join-mastery-grading). Come join us!
+
+You can also follow [@CheckItProblems on Twitter](https://twitter.com/checkitproblems).
+
 ## 0.2 Authoring Demo Video
 
 [![CheckIt 0.2 Authoring Demo](http://img.youtube.com/vi/kZ6C_fa4BkM/0.jpg)](http://www.youtube.com/watch?v=kZ6C_fa4BkM "CheckIt 0.2 Authoring Demo")
