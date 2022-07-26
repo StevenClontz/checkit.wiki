@@ -1,3 +1,17 @@
+# Writing SageMath
+
+Here are two recommended resources:
+
+- Tutorial: https://doc.sagemath.org/html/en/tutorial/index.html
+- Reference Manual: https://doc.sagemath.org/html/en/reference/index.html
+
+One note: the "working directory" for running your generators is the location of `bank.xml`. So, for example,
+if you have a bank at `/my/great/bank/bank.xml`, you are editing a generator at `/my/great/bank/outcomes/foo/generator.sage`,
+and you want to load some common custom code at `/my/great/bank/library/common.sage`, you should use the line
+`load("library/common.sage")` in your generator.
+
+# The CheckIt Module
+
 When authoring SageMath generators, CheckIt supplies a `CheckIt` module with several helpful tools.
 
 ## `CheckIt.vars`
