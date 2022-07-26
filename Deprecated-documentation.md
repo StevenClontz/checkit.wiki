@@ -18,11 +18,6 @@ Open `dashboard.ipynb` to get started. The dashboard contains instructions on
 **building banks** to get files for a bank that can be used with
 your LMS or the CheckIt Viewer.
 
-## Connect with the community
-
-Our community of authors and developers is organized in the `#checkit-app` channel of the
-[Alternative Grading Slack workspace](https://bit.ly/join-mastery-grading). Come join us!
-
 ## Using your bank with the CheckIt Viewer
 
 Using custom generated banks with the CheckIt Viewer at <https://checkit.clontz.org>
