@@ -7,7 +7,8 @@ We can definitely use better documentation! Please share your writeups/videos he
 Our community of authors and developers is organized in the `#checkit-app` channel of the
 [Alternative Grading Slack workspace](https://bit.ly/join-mastery-grading). Come join us!
 
-You can also follow [@CheckItProblems on Twitter](https://twitter.com/checkitproblems).
+You can also follow [@CheckItProblems on Twitter](https://twitter.com/checkitproblems)
+or email the lead developer at <steven.clontz@gmail.com>.
 
 ## 0.2 Authoring Demo Video
 
