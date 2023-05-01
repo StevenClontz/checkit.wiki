@@ -10,7 +10,7 @@ We recommend using the Windows Subsystem for Linux, because the Windows version 
 Once your WSL is installed, run your shiny new Ubuntu shell and issue the following commands:
 ```
 sudo apt-get update -y && apt-get upgrade -y
-sudo apt install sage jupyter
+sudo apt install sagemath jupyter
 pip install --upgrade pip
 export PATH="$HOME/.local/bin:$PATH"
 ```
