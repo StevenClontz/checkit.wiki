@@ -2,6 +2,8 @@ SpaTeXt is an XML vocabulary based upon [PreTeXt](https://pretextbook.org) proje
 
 In CheckIt, templates are written using [Mustache](https://mustache.github.io/) to inject randomized data created by a [generator](SageMath-generators) into a SpaTeXt document.
 
+SpaTeXt templates (without Mustache) can be previewed at https://spatext.clontz.org/0.2/
+
 The following tags are currently supported.
 
 ## Structural Tags
