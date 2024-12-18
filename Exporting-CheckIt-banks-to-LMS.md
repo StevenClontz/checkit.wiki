@@ -29,4 +29,18 @@ Once these steps are done a single time, the instructor can create Canvas quizze
 From the bank home page, make sure the "Show Instructor Features" box is checked, and select "LMS Export". 
 
 At the present time a caution appears, warning the user to use the Chrome browser and not to export too many outcomes at once. Before you export,
-you should consider the structure of the assessment you want to generate. 
+you should consider the structure of the assessment you want to generate. Each zip file needs to correspond to a Canvas Question Bank. It's easier to
+export them one by one from CheckIt than it is to take the zip files apart. So, if you want questions that correspond to outcomes in a 1-1 way, you
+will need a different Question Bank for each outcome. Using the [2024 Linear Algebra book from tbil.org](https://library.tbil.org/2024/linear-algebra/)
+as an example, we would need to export 25 zip files, one for each of the 25 outcomes.
+
+#### Creating CSV to populate Canvas Outcomes
+
+#### Importing the QTI files to create Question Banks
+
+This step needs to be performed once for each Question Bank you are creating. Each Question Bank corresponds to a single zip file (you generated
+these in the first part of this walkthrough). In the Canvas Settings page for your course, find the Import Course Content button. Select the "QTI .zip file" option from the dropdown menu and browse to the zip file you wish to upload. Select "-- Create new question bank --" from the dropdown that
+appears. Do *not* check the "Import existing quizzes as New Quizzes" box. Check the "Overwrite assessment content with matching IDs" box in the rare case
+that it is appropriate. Click Import. A progress bar will appear. The process takes some time. When it is finished the Question Bank will be available
+to use in quizzes.
+
