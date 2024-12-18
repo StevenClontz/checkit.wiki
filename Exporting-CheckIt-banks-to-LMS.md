@@ -31,7 +31,7 @@ From the bank home page, make sure the "Show Instructor Features" box is checked
 At the present time a caution appears, warning the user to use the Chrome browser and not to export too many outcomes at once. Before you export,
 you should consider the structure of the assessment you want to generate. Each zip file needs to correspond to a Canvas Question Bank. It's easier to
 export them one by one from CheckIt than it is to take the zip files apart. So, if you want questions that correspond to outcomes in a 1-1 way, you
-will need a different Question Bank for each outcome. Using the [2024 Linear Algebra book from tbil.org](https://library.tbil.org/2024/linear-algebra/)
+will need a different Question Bank for each outcome. Using the [2024 Linear Algebra book from tbil.org](https://library.tbil.org/2024/linear-algebra/exercises/#/assessment)
 as an example, we would need to export 25 zip files, one for each of the 25 outcomes.
 
 #### Creating CSV to populate Canvas Outcomes
