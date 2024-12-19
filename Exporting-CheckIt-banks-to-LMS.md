@@ -36,7 +36,7 @@ as an example, we would need to export 25 zip files, one for each of the 25 outc
 
 #### Creating CSV to populate Canvas Outcomes
 
-An instructor might wish to align CheckIt questions in a Question Bank (on a quiz or other Canvas assessment) to Canvas Outcomes. This allows the use of a grading rubric inherent in the Outcome. Creating Outcomes in Canvas is easier if done in bulk using the CSV import format ([example here](https://github.com/user-attachments/files/18200566/test-canvas-outcomes.csv)) ([alternatively at Google Drive](https://docs.google.com/spreadsheets/d/1vunR7_KazcUKSb0MtGcOS1kqbPlFRWcFMMM0HCKL7ZA/edit?usp=sharing)) for outcomes corresponding to [Linear Algebra 2024](https://library.tbil.org/2024/linear-algebra/exercises/#/export)). 
+An instructor might wish to align CheckIt questions in a Question Bank (on a quiz or other Canvas assessment) to Canvas Outcomes. This allows the use of a grading rubric inherent in the Outcome. Creating Outcomes in Canvas is easier if done in bulk using the CSV import format ([example here](https://github.com/user-attachments/files/18200566/test-canvas-outcomes.csv) ([alternatively at Google Drive](https://docs.google.com/spreadsheets/d/1vunR7_KazcUKSb0MtGcOS1kqbPlFRWcFMMM0HCKL7ZA/edit?usp=sharing)) for outcomes corresponding to [Linear Algebra 2024](https://library.tbil.org/2024/linear-algebra/exercises/#/export)). 
 
 The first column's entries need to be unique across your institution's Canvas installation (so using the same outcomes in a different course means
 new IDs are necessary).
