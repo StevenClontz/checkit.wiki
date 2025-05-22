@@ -13,3 +13,8 @@ or email the lead developer at <steven.clontz@gmail.com>.
 ## 0.2 Authoring Demo Video
 
 [![CheckIt 0.2 Authoring Demo](http://img.youtube.com/vi/kZ6C_fa4BkM/0.jpg)](http://www.youtube.com/watch?v=kZ6C_fa4BkM "CheckIt 0.2 Authoring Demo")
+
+## 0.2.7 Setup/Upgrade Videos
+
+- https://www.youtube.com/watch?v=dDC1L1L2hds
+- https://www.youtube.com/watch?v=aC_SACvV_hk
