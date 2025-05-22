@@ -4,11 +4,10 @@ We can definitely use better documentation! Please share your writeups/videos he
 
 ## Connect with the community
 
-Our community of authors and developers is organized in the `#checkit-app` channel of the
-[Alternative Grading Slack workspace](https://join.slack.com/t/alternativegrading/shared_invite/zt-21f7tt5mt-YhHwCuTqsLFoc1kPomstZw). Come join us!
+Our community of authors and developers is organized in the `#checkit` channel of the
+[PROSE Consortium Discord server](https://discord.gg/UScmJVa25f). Come join us!
 
-You can also follow [@CheckItProblems on Twitter](https://twitter.com/checkitproblems)
-or email the lead developer at <steven.clontz@gmail.com>.
+You can also follow [@clontz.org on BlueSky](https://bsky.app/profile/clontz.org).
 
 ## 0.2 Authoring Demo Video
 
