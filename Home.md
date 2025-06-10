@@ -9,11 +9,10 @@ Our community of authors and developers is organized in the `#checkit` channel o
 
 You can also follow [@clontz.org on BlueSky](https://bsky.app/profile/clontz.org).
 
+## 0.2.7 Tutorial
+
+- https://youtu.be/JICMaBtErJ8
+
 ## 0.2 Authoring Demo Video
 
 [![CheckIt 0.2 Authoring Demo](http://img.youtube.com/vi/kZ6C_fa4BkM/0.jpg)](http://www.youtube.com/watch?v=kZ6C_fa4BkM "CheckIt 0.2 Authoring Demo")
-
-## 0.2.7 Setup/Upgrade Videos
-
-- https://www.youtube.com/watch?v=dDC1L1L2hds
-- https://www.youtube.com/watch?v=aC_SACvV_hk
